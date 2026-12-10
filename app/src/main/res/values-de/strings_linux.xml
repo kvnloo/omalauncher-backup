@@ -239,4 +239,5 @@
     <string name="packages_missing">fehlend (%1$d)</string>
     <string name="packages_missing_about">aus deinem import oder von deinen widgets gebraucht.</string>
     <string name="packages_missing_forget">liste vergessen</string>
+    <string name="linux_agent_vibe">Coding-Agent von Mistral AI</string>
 </resources>

@@ -238,4 +238,5 @@
     <string name="packages_missing">eksik (%1$d)</string>
     <string name="packages_missing_about">içe aktardığın dosyadan gelenler ya da widget’larının gerektirdikleri.</string>
     <string name="packages_missing_forget">listeyi unut</string>
+    <string name="linux_agent_vibe">Mistral AI’ın kodlama ajanı</string>
 </resources>

@@ -285,4 +285,5 @@
     <string name="packages_missing">미설치(%1$d)</string>
     <string name="packages_missing_about">가져온 목록에 있거나 위젯에 필요한 패키지입니다.</string>
     <string name="packages_missing_forget">목록 지우기</string>
+    <string name="linux_agent_vibe">Mistral AI의 코딩 에이전트</string>
 </resources>

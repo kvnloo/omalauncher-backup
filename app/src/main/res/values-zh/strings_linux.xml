@@ -234,4 +234,5 @@
     <string name="packages_missing">缺少（%1$d）</string>
     <string name="packages_missing_about">来自你导入的文件，或是你的小组件需要的。</string>
     <string name="packages_missing_forget">清除列表</string>
+    <string name="linux_agent_vibe">Mistral AI 的编程智能体</string>
 </resources>

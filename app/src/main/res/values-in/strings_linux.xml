@@ -234,4 +234,5 @@
     <string name="packages_missing">belum terinstal (%1$d)</string>
     <string name="packages_missing_about">dari impormu, atau dibutuhkan widget kamu.</string>
     <string name="packages_missing_forget">lupakan daftar</string>
+    <string name="linux_agent_vibe">Agen coding dari Mistral AI</string>
 </resources>

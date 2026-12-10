@@ -248,4 +248,5 @@
     <string name="packages_missing">бракує (%1$d)</string>
     <string name="packages_missing_about">з імпорту або потрібні вашим віджетам.</string>
     <string name="packages_missing_forget">забути список</string>
+    <string name="linux_agent_vibe">Агент для програмування від Mistral AI</string>
 </resources>

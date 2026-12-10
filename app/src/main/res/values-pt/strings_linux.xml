@@ -244,4 +244,5 @@
     <string name="packages_missing">faltando (%1$d)</string>
     <string name="packages_missing_about">da sua importação ou exigidos pelos seus widgets.</string>
     <string name="packages_missing_forget">esquecer a lista</string>
+    <string name="linux_agent_vibe">Agente de programação da Mistral AI</string>
 </resources>
