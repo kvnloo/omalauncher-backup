@@ -285,4 +285,5 @@
     <string name="linux_app_removes_package">بستهٔ ⁨%1$s⁩ و هر چه فقط برای آن لازم بود حذف می‌شود.</string>
     <string name="linux_app_deletes_file">⁨%1$s⁩ حذف می‌شود.</string>
     <string name="linux_app_uninstall_failed">نصب ⁨%1$s⁩ حذف نشد</string>
+    <string name="linux_agent_vibe">عامل برنامه‌نویسی Mistral AI</string>
 </resources>

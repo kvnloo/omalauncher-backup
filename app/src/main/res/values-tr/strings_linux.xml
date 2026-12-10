@@ -233,4 +233,5 @@
     <string name="linux_app_removes_package">%1$s paketini ve yalnızca onun gerektirdiklerini kaldırır.</string>
     <string name="linux_app_deletes_file">%1$s dosyasını siler.</string>
     <string name="linux_app_uninstall_failed">%1$s kaldırılamadı</string>
+    <string name="linux_agent_vibe">Mistral AI’ın kodlama ajanı</string>
 </resources>
