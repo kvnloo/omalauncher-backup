@@ -245,4 +245,5 @@
     <string name="settings_hours_ago">prije %1$d h</string>
     <string name="settings_days_ago">prije %1$d d</string>
     <string name="licenses_use_speech">pokreće govorne modele</string>
+    <string name="linux_agent_vibe">Mistral AI-jev agent za kodiranje</string>
 </resources>

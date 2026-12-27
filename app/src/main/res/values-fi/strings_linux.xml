@@ -256,4 +256,5 @@
     <string name="settings_hours_ago">%1$d t sitten</string>
     <string name="settings_days_ago">%1$d pv sitten</string>
     <string name="licenses_use_speech">pyörittää puhemalleja</string>
+    <string name="linux_agent_vibe">Mistral AI:n koodausagentti</string>
 </resources>
